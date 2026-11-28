@@ -35,16 +35,16 @@ I'm a Software Engineer interested in building reliable backend systems, scalabl
   <img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,postgres,prisma,redis,mysql,php,laravel,vue,tailwind,docker,aws,git,github,vscode&perline=9" alt="Technology stack" />
 </p>
 
-## 📊 GitHub Statistics
+ <!-- ## 📊 GitHub Statistics  -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="./profile/stats.svg" height="180" alt="Vibhor's GitHub statistics" />
   <img src="./profile/top-langs.svg" height="180" alt="Most-used programming languages" />
 </p>
 
 <p align="center">
   <img src="./profile/streak.svg" width="75%" alt="GitHub contribution streak" />
-</p>
+</p> -->
 
 ## 🤝 Let's Connect
 
