@@ -26,8 +26,9 @@ I'm a Software Engineer interested in building reliable backend systems, scalabl
 - 🔭 Working on backend services and API development.
 - 💻 Main stack: **Node.js, NestJS, TypeScript, PostgreSQL, Prisma, and Docker**.
 - 🧩 Experience with **Laravel, MySQL, Vue.js, and Tailwind CSS**.
-<!--- ☁️ Working with cloud and deployment tools, including **AWS**. -->
 - 🌱 Currently exploring **Generative AI and LLM application development**.
+<!--- ☁️ Working with cloud and deployment tools, including **AWS**. -->
+
 
 ## 🛠️ Tech Stack
 
